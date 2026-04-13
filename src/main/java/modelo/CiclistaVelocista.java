@@ -8,6 +8,7 @@ package modelo;
  *
  * @author juanc
  */
+
 public class CiclistaVelocista extends Competidor {
 
     private String especialidad;
@@ -26,7 +27,6 @@ public class CiclistaVelocista extends Competidor {
     public String getEspecialidad() { return especialidad; }
     public void setEspecialidad(String especialidad) { this.especialidad = especialidad; }
 
-    // Sobrescritura usando super (requisito del taller)
     @Override
     public String toString() {
         return super.toString() + " | Tipo: Velocista | Especialidad: " + especialidad;

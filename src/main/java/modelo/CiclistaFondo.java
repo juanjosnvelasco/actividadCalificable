@@ -10,7 +10,7 @@ package modelo;
  */
 public class CiclistaFondo extends Competidor {
 
-    private int resistencia; 
+    private int resistencia;
 
     public CiclistaFondo() {
         super();
@@ -26,7 +26,6 @@ public class CiclistaFondo extends Competidor {
     public int getResistencia() { return resistencia; }
     public void setResistencia(int resistencia) { this.resistencia = resistencia; }
 
-    // Sobrescritura usando super
     @Override
     public String toString() {
         return super.toString() + " | Tipo: Fondo | Resistencia: " + resistencia + "/100";

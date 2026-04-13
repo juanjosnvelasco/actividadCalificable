@@ -8,18 +8,17 @@ package modelo;
  *
  * @author juanc
  */
+
 public class Competidor {
     private String nombre;
     private int edad;
     private String pais;
     private int rankingMundial;
-    private double estatura;   
-    private double peso;       
+    private double estatura;
+    private double peso;
 
-    
     public Competidor() {}
 
-    
     public Competidor(String nombre, int edad, String pais, int rankingMundial, 
                       double estatura, double peso) {
         this.nombre = nombre;
@@ -30,7 +29,7 @@ public class Competidor {
         this.peso = peso;
     }
 
-    
+    // Getters y Setters
     public String getNombre() { return nombre; }
     public void setNombre(String nombre) { this.nombre = nombre; }
 
@@ -49,19 +48,17 @@ public class Competidor {
     public double getPeso() { return peso; }
     public void setPeso(double peso) { this.peso = peso; }
 
-    // Sobrecarga 1
     public void actualizarRanking(int puntosGanados) {
         this.rankingMundial = Math.max(1, this.rankingMundial - (puntosGanados / 10));
     }
 
-    
     public void actualizarRanking(int puntosGanados, boolean esEventoFinal) {
         if (esEventoFinal) {
-            for (int ronda = 0; ronda < 3; ronda++) {           
+            for (int ronda = 0; ronda < 3; ronda++) {
                 if (puntosGanados > 50) {
                     this.rankingMundial -= 5;
                 } else {
-                    for (int i = 0; i < 2; i++) {             
+                    for (int i = 0; i < 2; i++) {
                         this.rankingMundial -= 2;
                     }
                 }

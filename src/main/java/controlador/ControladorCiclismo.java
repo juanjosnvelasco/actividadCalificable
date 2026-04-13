@@ -8,7 +8,6 @@ package controlador;
  *
  * @author juanc
  */
-
 import java.util.ArrayList;
 import modelo.CiclistaFondo;
 import modelo.CiclistaVelocista;
@@ -63,7 +62,7 @@ public class ControladorCiclismo {
 
         CiclistaVelocista velocista = new CiclistaVelocista(nombre, edad, pais, ranking, estatura, peso, especialidad);
         competidores.add(velocista);
-        vista.mostrarMensaje("Velocista agregado exitosamente.");
+        vista.mostrarMensaje("✅ Velocista agregado exitosamente.");
     }
 
     private void agregarFondo() {
@@ -77,7 +76,7 @@ public class ControladorCiclismo {
 
         CiclistaFondo fondo = new CiclistaFondo(nombre, edad, pais, ranking, estatura, peso, resistencia);
         competidores.add(fondo);
-        vista.mostrarMensaje("Ciclista de Fondo agregado exitosamente.");
+        vista.mostrarMensaje("✅ Ciclista de Fondo agregado exitosamente.");
     }
 
     private void mostrarCompetidores() {
@@ -100,6 +99,7 @@ public class ControladorCiclismo {
 
         mostrarCompetidores();
         int indice = vista.pedirIndiceCompetidor();
+        
         if (indice < 0 || indice >= competidores.size()) {
             vista.mostrarMensaje("Índice inválido.");
             return;
@@ -109,6 +109,6 @@ public class ControladorCiclismo {
         boolean esFinal = vista.pedirEsEventoFinal();
 
         competidores.get(indice).actualizarRanking(puntos, esFinal);
-        vista.mostrarMensaje("Ranking actualizado correctamente.");
+        vista.mostrarMensaje("✅ Ranking actualizado correctamente.");
     }
 }

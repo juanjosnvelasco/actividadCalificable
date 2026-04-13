@@ -8,6 +8,7 @@ package vista;
  *
  * @author juanc
  */
+
 import java.util.Scanner;
 
 public class VistaCiclismo {
@@ -31,7 +32,7 @@ public class VistaCiclismo {
 
     public String pedirNombre() {
         System.out.print("Ingrese nombre: ");
-        scanner.nextLine(); // limpiar buffer
+        scanner.nextLine(); 
         return scanner.nextLine();
     }
 
@@ -42,7 +43,7 @@ public class VistaCiclismo {
 
     public String pedirPais() {
         System.out.print("Ingrese país: ");
-        scanner.nextLine(); // limpiar buffer
+        scanner.nextLine();
         return scanner.nextLine();
     }
 
