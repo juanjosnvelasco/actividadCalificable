@@ -8,6 +8,27 @@ package modelo;
  *
  * @author juanc
  */
-public class CiclistaFondo {
-    
+public class CiclistaFondo extends Competidor {
+
+    private int resistencia; 
+
+    public CiclistaFondo() {
+        super();
+        this.resistencia = 85;
+    }
+
+    public CiclistaFondo(String nombre, int edad, String pais, int ranking, 
+                         double estatura, double peso, int resistencia) {
+        super(nombre, edad, pais, ranking, estatura, peso);
+        this.resistencia = resistencia;
+    }
+
+    public int getResistencia() { return resistencia; }
+    public void setResistencia(int resistencia) { this.resistencia = resistencia; }
+
+    // Sobrescritura usando super
+    @Override
+    public String toString() {
+        return super.toString() + " | Tipo: Fondo | Resistencia: " + resistencia + "/100";
+    }
 }
